@@ -39,7 +39,7 @@ Foundation COO Revant also started working on native mobile apps, a big gap iden
 
 In 2017-18 we were able to raise more than $50,000. Considering that we did not put in any additional effort to raise more funds, we should be able to raise more funds for this year with a dedicated staff.
 
-This year foundation should also run specific crowd-sourcing campaigns for modules and facilitate pooling of funds from various users, who want the same set of features.
+This year foundation should also run specific crowd-sourcing campaigns for modules and facilitate pooling of funds from various users, who want the same set of features, localizations, integrations.
 
 - Goal for 2018-19: $120,000
 - Sources
