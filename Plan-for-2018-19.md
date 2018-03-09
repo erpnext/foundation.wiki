@@ -37,35 +37,33 @@ Foundation COO Revant also started working on native mobile apps, a big gap iden
 
 ### Fundraising
 
-In 2017-18 we were able to raise
+In 2017-18 we were able to raise more than $50,000. Considering that we did not put in any additional effort to raise more funds, we should be able to raise more funds for this year with a dedicated staff.
 
-Goal $120,000
-Sources
-50% Memberships
-30% Bounty Pools
-20% Grants
+This year foundation should also run specific crowd-sourcing campaigns for modules and facilitate pooling of funds from various users, who want the same set of features.
 
+- Goal for 2018-19: $120,000
+- Sources
+   - 50% Memberships
+   - 30% Bounty Pools
+   - 20% Grants
 
-Plan for 2018-19
+### Projects for 2018-19
 
-There is still a need 
-
-
-Roadmap
-Preparation of 3-6 month roadmap
-Native mobile Apps
-Fully native mobile apps in Kotlin
-Designed specifically for mobile
-Bounties
-Collection of bounty funds (Crowdsourcing)
-Prepare list of requirements
-Prepare target amount
-Foundation to match amount
-Execution via service providers
-Events
-Annual Conference (Mumbai/Bangalore)
-5 Other meetups (developer and user)
-Hiring
-New CEO
+- Roadmap
+   - Preparation of 3-6 month roadmap
+- Native mobile Apps
+   - Fully native mobile apps in Kotlin
+   - Designed specifically for mobile
+- Bounties
+   - Collection of bounty funds (Crowdsourcing)
+   - Prepare list of requirements
+   - Prepare target amount
+   - Foundation to match amount
+   - Execution via service providers
+- Events
+   - Annual Conference (Mumbai/Bangalore)
+   - 5 Other meetups (developer and user)
+- Hiring
+   - ?
 
 
