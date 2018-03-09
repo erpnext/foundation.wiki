@@ -1,6 +1,6 @@
-## ERPNext Foundation - Goals for 2018-19
+# ERPNext Foundation - Goals for 2018-19
 
-Summary of 2017-18 Foundation Activities
+## Summary of 2017-18 Foundation Activities
 
 It was decided that foundation resources should focus more and stability rather than adding features. Considering this, a lot of bugs were identified and fixed by Foundation developers Tunde, Vishal, Zarrar and Revant
 
@@ -35,7 +35,7 @@ Foundation COO Revant also started working on native mobile apps, a big gap iden
 - Mobile Apps
    - Native mobile app framework FrappeKT (in Kotlin) - WIP
 
-### Fundraising
+## Fundraising
 
 In 2017-18 we were able to raise more than $50,000. Considering that we did not put in any additional effort to raise more funds, we should be able to raise more funds for this year with a dedicated staff.
 
@@ -47,7 +47,7 @@ This year foundation should also run specific crowd-sourcing campaigns for modul
    - 30% Bounty Pools
    - 20% Grants
 
-### Projects for 2018-19
+## Projects for 2018-19
 
 - Roadmap
    - Preparation of 3-6 month roadmap
