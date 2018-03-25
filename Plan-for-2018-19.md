@@ -33,7 +33,7 @@ Foundation COO Revant also started working on native mobile apps, a big gap iden
    - Employee Tree
    - Task Tree
 - Mobile Apps
-   - Native mobile app framework FrappeKT (in Kotlin) - WIP
+   - Native mobile app framework (WIP)
 
 ## Fundraising
 
@@ -51,8 +51,8 @@ This year foundation should also run specific crowd-sourcing campaigns for modul
 
 - Roadmap
    - Preparation of 3-6 month roadmap
-- Native mobile Apps
-   - Fully native mobile apps in Kotlin
+- Mobile Apps
+   - Build function specific mobile apps.
    - Designed specifically for mobile
 - Bounties
    - Collection of bounty funds (Crowdsourcing)
