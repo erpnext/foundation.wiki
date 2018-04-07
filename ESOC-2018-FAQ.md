@@ -1,4 +1,4 @@
-[WIP]
+
 
 #### What are the criteria for selection?
 
