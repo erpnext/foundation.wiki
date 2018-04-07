@@ -20,4 +20,4 @@ We started with focusing on few projects. We will not promise that the project w
 
 #### Are all the projects listed a part of same ionic application or each different application?
 
-### Does the app involve multiple vendors as well as multiple customers(similar to Urbanclap / freelancer.com) or a single vendor? (Server / Client / Users Architecture)
+#### Does the app involve multiple vendors as well as multiple customers(similar to Urbanclap / freelancer.com) or a single vendor? (Server / Client / Users Architecture)
