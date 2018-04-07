@@ -18,7 +18,11 @@ We started with focusing on few projects. We will not promise that the project w
 
 #### Even if I'm not preparing for gsoc, and completely new to open source, can I still apply?
 
+As long as you are eager to learn about FOSS and contribute, do apply! We will read all applications seriously.
+
 #### Are all the projects listed a part of same ionic application or each different application?
+
+All the applications are different ionic applications
 
 #### Does the app involve multiple vendors as well as multiple customers or a single vendor?
 
