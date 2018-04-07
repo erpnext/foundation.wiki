@@ -2,11 +2,15 @@
 
 #### What are the criteria for selection?
 
+We will go through your application in detail. Your contributions seen on your github profile will be plus. Well drafted project description and application is also a plus.
+
 #### Can one more app / project other than the ones [here](https://github.com/frappe-apps/) be proposed?
 
 We started with focusing on few projects. We will not promise that the project will be added immediately for this summer. You can email us if you are passionate about your proposal. We'll read your emails and keep in touch with you.
 
 #### All projects are mobile apps only? What about desktop or web apps?
+
+Although we are focusing on mobile apps, with the choice of language and frameworks 
 
 #### Is it necessary to use only Ionic framework to build the apps?
 
