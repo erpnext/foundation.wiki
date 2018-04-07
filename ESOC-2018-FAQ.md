@@ -10,7 +10,7 @@ We started with focusing on few projects. We will not promise that the project w
 
 #### All projects are mobile apps only? What about desktop or web apps?
 
-Although we are focusing on mobile apps, with the choice of language and frameworks 
+Right now, we have decided to do mobile apps only.
 
 #### Is it necessary to use only Ionic framework to build the apps?
 
