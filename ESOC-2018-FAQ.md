@@ -1,0 +1,21 @@
+[WIP]
+
+What are the criteria for selection?
+
+Can one more app / project other than the ones [here](https://github.com/frappe-apps/) be proposed?
+
+Projects are mobile apps only? What about desktop or web apps?
+
+Is it necessary to use only Ionic framework to build the apps?
+
+Is it necessary to attach some basic project built using FrappeJS and Ionic?
+
+Do we need to make a Web View using FrappeJS and Ionic and need to incorporate in Android App as a Web View? (Technical details of Projects)
+
+What goes in "Proposed Solution"?
+
+Even if I'm not preparing for gsoc, and completely new to open source, can I still apply?
+
+Are all the projects listed a part of same ionic application or each different application?
+
+Also Does app involve multiple  vendors as well as multiple customers(similar to Urbanclap / freelancer.com) or a single vendor? (Server / Client / Users Architecture)
