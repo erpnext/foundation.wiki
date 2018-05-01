@@ -2,9 +2,9 @@
 
 ## Summary of 2017-18 Foundation Activities
 
-It was decided that foundation resources should focus more and stability rather than adding features. Considering this, a lot of bugs were identified and fixed by Foundation developers Tunde, Vishal, Zarrar and Revant
+It was decided that foundation resources should focus more on stability rather than adding features. Considering this, a lot of bugs were identified and fixed by Foundation developers Tunde, Vishal, Zarrar and Revant.
 
-Foundation COO Revant also started working on native mobile apps, a big gap identified by many users and these will be released in the next couple of months
+Foundation COO Revant also started working on native mobile apps, a big gap identified by many users and these will be released in the next couple of months.
 
 #### Projects under Foundation
 
