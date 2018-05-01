@@ -1,5 +1,4 @@
 
-
 #### What are the criteria for selection?
 
 We will go through your application in detail. Your contributions seen on your github profile will be plus. Well drafted project description and application is also a plus.
@@ -42,4 +41,4 @@ Single vendor. Each app will be used for one company. That’s the idea for now.
 
 #### Can I apply to be a mentor?
 
-There are no positions for mentors as off now. This is only open for students right now.
+There are no positions for mentors as of now. This is only open for students right now.
