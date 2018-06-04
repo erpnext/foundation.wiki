@@ -2,14 +2,16 @@ Let us look at how a typical organisation operates.
 
 ## The Organisation
 
-Gadgets Technologies Pvt Ltd is an organisation in consumer electronic business. It procures raw materials, manufactures electronic goods, sells and provides services to consumers.
+Gadgets Technologies Pvt Ltd is an organisation in consumer electronic business. 
+
+It procures raw materials, design, manufactures electronic goods, sells and provides services to consumers.
 
 GTPL has its head quarters in Mumbai and has branch offices across 10 cities.
 
 Gadgets Technologies Pvt Ltd has following departments
 
 * Sales and Marketing
-* Logistics(Procurement,Movement of stock between departments/locations and interaction with suppliers)
+* Logistics(Procurement and Movement of stock between departments/branches)
 * Manufacturing
 * Accounts
 * Design
@@ -30,12 +32,12 @@ Each department shares the report in spreadsheets to management.
 
 As you can see its death by 1000 spreadsheets and numerous eMails.
 
-## Problems Being faced
+## Problems Being Faced
 
 Fundamental problems being faced by GTPL
-    * Each department uses its own set of tools which are disconnected from each other leading to duplication of efforts which costs time and money
-    * No tool for organisation members to effectively communicate with each other.
-    * No single platform which can provide data to act as a decision support system
+* Each department uses its own set of tools which are disconnected from each other leading to duplication of efforts which costs time and money
+* No tool for organisation members to effectively communicate with each other.
+* No single platform which can provide data to act as a decision support system
 
 
 
@@ -49,36 +51,23 @@ ERPNext is an integrated tool to efficiently capture, store, manage, retrieve, i
 
 ## The Plan
 
-Let us start with the implementation. We will have 
+Let us start with the implementation. We will divide the implementation into four phases. 
 
-* Setting up the system
-* Configuration
-* Customization
-* Data import
+1. Setting up the system
+  * Installation wizard
+  * Create users and roles
+  * Permission
 
-We will 
+2. Configuration
+  * Chart of Account and Chart of Cost Centre
+  *
+3. Customization
+  * Custom fields
+  * Custom reports
+  * Print formats
+  * Workflows
 
-3. CRM
-
-Problems:
-
-Solution
-
-4. Buying
-
-5. Stock
-
-5. Manufacturing
-
-6. Selling
-
-7. Accounts
-
-8. Support
-
-9. Projects
-
-10. HR
-
-11. Website
+4. Data import
+  * Master Data
+  * Opening Balances
 
