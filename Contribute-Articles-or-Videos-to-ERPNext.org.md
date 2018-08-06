@@ -1,5 +1,3 @@
-### Articles Wanted For
-
 Please read the style guides written below for writing tone. Articles will be evaluated on:
 
 1. Originality
@@ -7,6 +5,8 @@ Please read the style guides written below for writing tone. Articles will be ev
 1. Clarity and readibility
 1. Freshness
 1. Humor
+
+### Articles or Videos Wanted For
 
 #### Beginner
 
