@@ -59,4 +59,4 @@ Technical Writing: [http://www.writethedocs.org/guide/writing/style-guides/](htt
 
 ---
 
-Submit your article to rushabh@erpnext.com for review
+Submit your article to write@erpnext.org for review
