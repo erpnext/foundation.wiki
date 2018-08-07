@@ -4,4 +4,5 @@ ERPNext Developer + Documentation sprint will be held on the 24th and 25th of Oc
 
 ---
 
-[Conference tickets](https://erpnext.org/conf/2018)
+- The goal of this event to actually contribute to ERPNext. Ofcourse you can network, but we expect you are willing spend more that 70% of your time contributing rather than just networking.
+- [Conference tickets](https://erpnext.org/conf/2018)
