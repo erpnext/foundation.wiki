@@ -6,6 +6,8 @@ Please read the style guides written below for writing tone. Articles will be ev
 1. Freshness
 1. Humor
 
+Expected length of article should be from 750 - 1000 words (3-4 min read).
+
 ### Articles or Videos Wanted For
 
 #### Beginner
