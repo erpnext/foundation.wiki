@@ -45,3 +45,5 @@ After registration, you can see more options on the sidebar.
 ### Manage your customer queries
 
 ![frappe erpnext com_desk 7](https://user-images.githubusercontent.com/9355208/46128901-a3710500-c252-11e8-835d-0f1b257a2146.png)
+
+![frappe erpnext com_desk 11](https://user-images.githubusercontent.com/9355208/46129288-cd76f700-c253-11e8-9e8b-165e76207a42.png)
